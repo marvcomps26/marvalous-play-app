@@ -2,6 +2,8 @@ name: Update Notification History
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
 
 permissions:
   contents: write
@@ -34,8 +36,20 @@ jobs:
             fs.readFileSync("onesignal-response.json", "utf8")
           );
 
+          const now = Math.floor(Date.now() / 1000);
+
           const notifications = (data.notifications || [])
-            .filter(item => item.completed_at > 0 && !item.canceled && item.send_after <= Math.floor(Date.now() / 1000) && item.successful > 0)
+            .filter(item =>
+              item.completed_at > 0 &&
+              !item.canceled &&
+              item.send_after <= now &&
+              item.successful > 0
+            )
+            .map(item => {
+              const title =
+                item.headings?.en ||
+                item.name ||
+                "Marvalous Competitions";
 
               const message =
                 item.contents?.en ||
