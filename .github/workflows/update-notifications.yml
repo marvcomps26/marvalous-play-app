@@ -35,7 +35,7 @@ jobs:
           );
 
           const notifications = (data.notifications || [])
-            .filter(item => item.completed_at || item.queued_at)
+            .filter(item => item.completed_at && !item.canceled)
             .map(item => {
               const title =
                 item.headings?.en ||
@@ -46,9 +46,7 @@ jobs:
                 item.contents?.en ||
                 "";
 
-              const timestamp =
-                item.completed_at ||
-                item.queued_at;
+              const timestamp = item.completed_at;
 
               return {
                 title,
