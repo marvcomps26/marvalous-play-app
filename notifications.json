@@ -1,6 +1,11 @@
 {
   "notifications": [
     {
+      "title": "🎯 Big night at the darts!",
+      "message": "Who wants this full home darts setup? Just 3p a ticket, drawn Sunday!",
+      "time": "2027-01-01T19:54:32.000Z"
+    },
+    {
       "title": "🎟️ Marv's Daily Drop is SOLD OUT!",
       "message": "All 10 tickets have gone! The winner is auto drawn after 12 noon tomorrow. Missed it? The next one opens Monday, 10am to 12 noon. Spend £5+ by card after 12 noon Sunday to be ready.",
       "time": "2026-12-31T15:15:40.000Z"
@@ -239,11 +244,6 @@
       "title": "🎈 WHO’S POPPING A BIG ONE? 👀",
       "message": "Jason & Annabel’s comp has £10,000 in instant wins hiding inside… and tickets are only £1! \n👉 Tap here and have a go!",
       "time": "2026-10-01T10:54:22.000Z"
-    },
-    {
-      "title": "⏰ 3 DAYS LEFT!",
-      "message": "Aimee’s Plinko is nearly over… and there are still TWO £1,000 INSTANT WINS hiding in there! 💷",
-      "time": "2026-09-30T21:09:46.000Z"
     }
   ]
 }
