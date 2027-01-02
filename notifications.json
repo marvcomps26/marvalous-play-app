@@ -1,6 +1,11 @@
 {
   "notifications": [
     {
+      "title": "📧 Check your emails! Half price code inside",
+      "message": "We've just sent a 50% off code to our email subscribers, but it's only for the first 10 to use it! Have a look in your inbox (and your spam folder) before it's gone ⏰",
+      "time": "2027-01-02T10:48:30.000Z"
+    },
+    {
       "title": "🎯 Big night at the darts!",
       "message": "Who wants this full home darts setup? Just 3p a ticket, drawn Sunday!",
       "time": "2027-01-01T19:54:32.000Z"
@@ -239,11 +244,6 @@
       "title": "🤫 DON’T TELL MARK & DAVE…",
       "message": "Go and have a look at Steelee’s Lucky Break!\nYou can thank me later 💜",
       "time": "2026-10-01T16:29:06.000Z"
-    },
-    {
-      "title": "🎈 WHO’S POPPING A BIG ONE? 👀",
-      "message": "Jason & Annabel’s comp has £10,000 in instant wins hiding inside… and tickets are only £1! \n👉 Tap here and have a go!",
-      "time": "2026-10-01T10:54:22.000Z"
     }
   ]
 }
